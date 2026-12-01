@@ -9,6 +9,8 @@ labels = pd.Index(np.arange(3))
 print(labels)
 obj2 = pd.Series([1.5, -2.5, 0], index=labels)
 print(obj2)
+print("----------------")
+print(obj2.index is labels) #checks whether obj2.index and labels refer to the exact same Python object in memory. 
 """
 Index(['a', 'b', 'c'], dtype='object')
 Index(['b', 'c'], dtype='object')
