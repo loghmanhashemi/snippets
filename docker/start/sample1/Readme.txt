@@ -15,5 +15,8 @@ docker start <container-name>
 docker ps -a  # all 
 docker ps -al # all + latest: -a -l
 sudo usermod -aG docker $USER # add current logged in user to docker group so without sudo docker commands will run
+docker run -it my-first-docker:latest sleep 10
+docker run -it my-first-docker:latest ls
+docker run -it my-first-docker:latest pwd
 docker run --rm my-cpp-app
 
