@@ -14,5 +14,7 @@ cause:
 solution:
     1.sudo apt install openjdk-17-jdk
     2.docker (because java 17 may have negative effect on other projects)
+        2.1 docker pull eclipse-temurin:17-jdk (proper docker image)
+
 
 -----------------------------------------------      
