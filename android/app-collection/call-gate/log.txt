@@ -1,0 +1,5 @@
+* What went wrong:
+Plugin [id: 'com.android.application', version: '8.10.1', apply: false] was not found in any of the following sources:
+
+cause: connection problem
+-----------------------------------------------
