@@ -2,4 +2,17 @@
 Plugin [id: 'com.android.application', version: '8.10.1', apply: false] was not found in any of the following sources:
 
 cause: connection problem
+solution: ---  
 -----------------------------------------------
+* What went wrong:
+An exception occurred applying plugin request [id: 'com.android.application', version: '8.10.1']
+> Failed to apply plugin 'com.android.internal.application'.
+   > Android Gradle plugin requires Java 17 to run. You are currently using Java 11.
+      Your current JDK is located in /usr/lib/jvm/java-11-openjdk-amd64
+cause: 
+    Your system is still using Java 11, but Android Gradle Plugin 8.10.1 requires Java 17 or newer.
+solution:
+    1.sudo apt install openjdk-17-jdk
+    2.docker
+
+-----------------------------------------------      
