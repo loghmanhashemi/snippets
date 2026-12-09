@@ -4,8 +4,8 @@ cat >> ~/.bashrc <<'EOF'
 
 android-build() {
     docker run --rm -it \
-        -v "$HOME/projects/MyAndroidApp:/workspace" \
-        -v "$HOME/Android/Sdk:/android-sdk" \
+        -v "$HOME/snippets/android/app-collection/call-gate:/workspace" \
+        -v "$HOME/tools/mobile/android/sdk:/android-sdk" \
         -v "$HOME/.gradle:/root/.gradle" \
         -w /workspace \
         -e ANDROID_HOME=/android-sdk \
