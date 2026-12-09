@@ -5,7 +5,7 @@ services:
 
     volumes:
       - .:/workspace
-      - ${HOME}/Android/Sdk:/android-sdk
+      - ${HOME}/tools/mobile/android/sdk:/android-sdk
       - ${HOME}/.gradle:/root/.gradle
 
     environment:
