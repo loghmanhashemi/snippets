@@ -13,3 +13,30 @@ print(data[data["three"] > 5])
 print(data < 5)
 data[data < 5] = 0
 print(data)
+"""
+a    1
+b    2
+c    3
+dtype: int64
+b    2
+c    3
+dtype: int64
+          one  two  three  four
+Ohio        0    1      2     3
+Colorado    4    5      6     7
+          one  two  three  four
+Colorado    4    5      6     7
+Utah        8    9     10    11
+New York   12   13     14    15
+            one    two  three   four
+Ohio       True   True   True   True
+Colorado   True  False  False  False
+Utah      False  False  False  False
+New York  False  False  False  False
+          one  two  three  four
+Ohio        0    0      0     0
+Colorado    0    5      6     7
+Utah        8    9     10    11
+New York   12   13     14    15
+
+"""
