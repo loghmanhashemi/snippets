@@ -1,5 +1,8 @@
 .vscode
 .gradle
+.kotlin
+.idea
+build
 *.out
 *.o
 *.gcm
