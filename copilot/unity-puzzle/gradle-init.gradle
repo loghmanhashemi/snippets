@@ -1,0 +1,20 @@
+beforeSettings { settings ->
+    settings.pluginManagement.repositories {
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+    }
+
+    allprojects {
+        repositories {
+            maven { url 'https://maven.aliyun.com/repository/google' }
+        }
+
+        gradle.beforeProject { project ->
+            project.repositories {
+                maven { url 'https://maven.aliyun.com/repository/google' }
+            }
+        }
+    }
+}
