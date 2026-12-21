@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="title">
+  <title id="title">Coffee mug illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f3ddd1"/>
+      <stop offset="1" stop-color="#dda98d"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff8e8"/>
+      <stop offset="1" stop-color="#d8cbb7"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="440" rx="36" fill="url(#bg)"/>
+  <circle cx="120" cy="92" r="75" fill="#fff4e8" opacity=".7"/>
+  <path d="M190 118h278v204c0 65-53 118-118 118h-42c-65 0-118-53-118-118V118z" fill="url(#cup)"/>
+  <path d="M468 172h36c76 0 76 162 0 162h-54" fill="none" stroke="#d8cbb7" stroke-width="40"/>
+  <path d="M468 172h36c76 0 76 162 0 162h-54" fill="none" stroke="#fff8e8" stroke-width="24"/>
+  <ellipse cx="329" cy="118" rx="139" ry="34" fill="#bc7955"/>
+  <ellipse cx="329" cy="118" rx="122" ry="24" fill="#4d3025"/>
+  <path d="M273 73c-28-44 31-44 3-87M337 73c-28-44 31-44 3-87M401 73c-28-44 31-44 3-87" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".7"/>
+</svg>

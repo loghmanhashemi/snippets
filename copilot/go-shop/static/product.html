@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product | Simple Shop</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">Simple<span>Shop</span></a>
+      <a class="back-link" href="/">← Back to shop</a>
+    </header>
+
+    <main class="detail-main">
+      <div id="product-detail" class="product-detail" aria-live="polite">
+        <p class="detail-loading">Loading product...</p>
+      </div>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="/static/product.js" defer></script>
+  </body>
+</html>

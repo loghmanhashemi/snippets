@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A simple online shopping demo" />
+    <title>Simple Shop</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">Simple<span>Shop</span></a>
+      <div class="header-actions">
+        <button id="music-button" class="music-button" type="button" aria-pressed="false">
+          <span class="music-icon" aria-hidden="true">♫</span>
+          <span id="music-label">Music off</span>
+        </button>
+        <button id="cart-button" class="cart-button" type="button">
+          Cart <span id="cart-count" class="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Everyday essentials</p>
+          <h1>Good finds for your everyday.</h1>
+          <p>Browse a small collection of useful, carefully selected products.</p>
+          <a class="hero-link" href="#catalog-heading">Explore the collection <span>↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="hero-shape hero-shape-headphones">
+            <span class="headphone-band"></span>
+            <span class="headphone-pad left"></span>
+            <span class="headphone-pad right"></span>
+          </div>
+          <div class="hero-shape hero-shape-mug"><span></span></div>
+          <div class="hero-shape hero-shape-note">NOTES<br />01</div>
+          <span class="spark spark-one">✦</span>
+          <span class="spark spark-two">✦</span>
+        </div>
+      </section>
+
+      <section aria-labelledby="catalog-heading">
+        <div class="section-heading">
+          <h2 id="catalog-heading">Shop the collection</h2>
+          <p id="catalog-status">Loading products...</p>
+        </div>
+        <div id="product-grid" class="product-grid"></div>
+      </section>
+    </main>
+
+    <aside id="compare-tray" class="compare-tray" aria-live="polite">
+      <div>
+        <strong>Compare products</strong>
+        <span id="compare-count">0 selected</span>
+      </div>
+      <div class="compare-actions">
+        <button id="clear-compare" class="text-button" type="button">Clear</button>
+        <a id="compare-button" class="compare-link" href="/compare">Compare now</a>
+      </div>
+    </aside>
+
+    <aside id="cart-panel" class="cart-panel" aria-hidden="true">
+      <div class="cart-header">
+        <h2>Your cart</h2>
+        <button id="close-cart" class="icon-button" type="button" aria-label="Close cart">
+          &times;
+        </button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cart-total">$0.00</strong>
+        </div>
+        <button id="checkout-button" class="primary-button" type="button">
+          Checkout
+        </button>
+      </div>
+    </aside>
+
+    <div id="overlay" class="overlay"></div>
+
+    <dialog id="checkout-dialog">
+      <form id="checkout-form" method="dialog">
+        <div class="dialog-heading">
+          <div>
+            <p class="eyebrow">Almost there</p>
+            <h2>Checkout</h2>
+          </div>
+          <button id="close-checkout" class="icon-button" type="button" aria-label="Close checkout">
+            &times;
+          </button>
+        </div>
+        <label>
+          Full name
+          <input name="customer_name" type="text" required maxlength="100" />
+        </label>
+        <label>
+          Email
+          <input name="email" type="email" required />
+        </label>
+        <label>
+          Shipping address
+          <textarea name="shipping_address" required maxlength="500"></textarea>
+        </label>
+        <button class="primary-button" type="submit">Place order</button>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>

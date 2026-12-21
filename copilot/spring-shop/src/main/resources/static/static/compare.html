@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compare Products | Simple Shop</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">Simple<span>Shop</span></a>
+      <a class="back-link" href="/">← Back to shop</a>
+    </header>
+
+    <main class="compare-main">
+      <section class="compare-heading">
+        <p class="eyebrow">Side by side</p>
+        <h1>Compare products</h1>
+        <p>Review the details that matter before choosing.</p>
+      </section>
+      <div id="compare-content" aria-live="polite">
+        <p class="detail-loading">Loading comparison...</p>
+      </div>
+    </main>
+    <script src="/static/compare.js" defer></script>
+  </body>
+</html>
