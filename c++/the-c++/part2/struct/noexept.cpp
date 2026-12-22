@@ -1,6 +1,6 @@
 /*
 noexcept is a C++ specifier that indicates a function is 
-not expected to throw exceptions.
+not expected to throw exceptions. It can influence performance.
 If an exception escapes a noexcept function, C++ calls:
 std::terminate();
 The program terminates. The exception cannot be caught by the caller.
