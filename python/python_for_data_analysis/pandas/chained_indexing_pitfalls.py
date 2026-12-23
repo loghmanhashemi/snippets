@@ -17,10 +17,18 @@ print("---------------")
 data.loc[data["four"] > 5] = 3
 print(data)
 print("---------------")
-
+print(data.loc[data.three == 5]["three"])
+#data.loc[data.three == 5]["three"] = 6 # assign the copy 
+print("---------------")
+print(data)
+print("---------------")
+data.loc[data.three == 5, "three"] = 6 # assign the original data
+print("---------------")
+print(data)
+print("---------------")
 
 """
-             one  two  three  four
+           one  two  three  four
 Ohio        0    1      2     3
 Colorado    4    5      6     7
 Utah        8    9     10    11
@@ -50,6 +58,21 @@ Colorado    3    3      3     3
 Utah        5    5      5     5
 New York    3    3      3     3
 ---------------
-
+Utah    5
+Name: three, dtype: int64
+---------------
+          one  two  three  four
+Ohio        1    1      2     3
+Colorado    3    3      3     3
+Utah        5    5      5     5
+New York    3    3      3     3
+---------------
+---------------
+          one  two  three  four
+Ohio        1    1      2     3
+Colorado    3    3      3     3
+Utah        5    5      6     5
+New York    3    3      3     3
+---------------
 
 """
